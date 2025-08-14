@@ -1,0 +1,60 @@
+11:19:01.351 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+11:19:01.364 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\AppData\Local\Temp\testng-eclipse--1430277905\testng-customsuite.xml
+
+11:19:01.397 [main] INFO  org.testng.internal.Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 13 ms.
+11:19:01.708 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@56102e1c: 96 ms
+11:19:01.731 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@7689ddef: 22 ms
+11:19:01.749 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@4108fa66: 16 ms
+11:19:01.761 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@1a6f2363: 11 ms
+11:19:01.771 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@76318a7d: 10 ms
+11:19:01.771 [main] INFO  org.testng.internal.Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@2a492f2a: 0 ms
+11:20:54.617 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+11:21:02.200 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+11:21:04.305 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+11:21:04.350 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+11:21:15.079 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+11:21:15.089 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+11:21:26.567 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+11:21:26.576 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+11:21:39.806 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+11:22:39.071 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+11:22:43.659 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRagistrationTest ****
+11:22:43.785 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Myaccount Link.. 
+11:22:44.463 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Register Link.. 
+11:22:44.484 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details.. 
+11:22:46.042 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message.. 
+11:22:46.122 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finishing TC001_AccountRagistrationTest ****
+11:22:48.662 [main] INFO  testCases.TC002_LoginTest - **** Starting TC_002_LoginTest ****
+11:22:50.138 [main] INFO  testCases.TC002_LoginTest - **** Finishing TC_002_LoginTest ****
+11:24:36.474 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+11:24:40.507 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRagistrationTest ****
+11:24:40.647 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Myaccount Link.. 
+11:24:41.073 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Register Link.. 
+11:24:41.077 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details.. 
+11:24:42.619 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message.. 
+11:24:42.670 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finishing TC001_AccountRagistrationTest ****
+11:24:45.076 [main] INFO  testCases.TC002_LoginTest - **** Starting TC_002_LoginTest ****
+11:24:46.808 [main] INFO  testCases.TC002_LoginTest - **** Finishing TC_002_LoginTest ****
+11:25:38.205 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+11:25:42.833 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRagistrationTest ****
+11:25:43.069 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Myaccount Link.. 
+11:25:43.634 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Register Link.. 
+11:25:43.639 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details.. 
+11:25:45.263 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message.. 
+11:25:45.330 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finishing TC001_AccountRagistrationTest ****
+11:25:48.265 [main] INFO  testCases.TC002_LoginTest - **** Starting TC_002_LoginTest ****
+15:49:20.382 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+15:57:26.526 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+

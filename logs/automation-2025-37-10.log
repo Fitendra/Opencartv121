@@ -1,0 +1,54 @@
+20:29:04.484 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:29:06.235 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:29:06.243 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:29:16.759 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:29:16.765 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:29:26.833 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:29:26.838 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:29:26.935 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:30:44.474 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+20:30:48.657 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:30:50.508 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:30:50.514 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:31:01.015 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:31:01.021 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:31:12.610 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:31:12.615 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:31:23.289 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:31:23.295 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:32:15.399 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+20:32:19.386 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:32:21.421 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:32:21.425 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:32:33.193 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:32:33.196 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:32:44.472 [main] INFO  testCases.TC003_LoginDDT - ***** Finished TC003_LoginDDT *****
+20:32:44.475 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:32:55.417 [main] INFO  testCases.TC003_LoginDDT - ***** starting TC_003_LogDDT *****
+20:37:52.936 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.940 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.942 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.942 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.942 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.942 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.943 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.943 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.950 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+20:37:52.955 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 5 ms.
+20:37:52.957 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.958 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+20:37:52.958 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.958 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.958 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.959 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.960 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.960 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.960 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.960 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.962 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+20:37:52.962 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+20:37:52.962 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.

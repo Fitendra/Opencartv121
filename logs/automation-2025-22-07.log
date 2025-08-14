@@ -1,0 +1,51 @@
+15:44:55.089 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+15:44:58.662 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRagistrationTest ****
+15:44:58.823 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Myaccount Link.. 
+15:45:00.078 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Register Link.. 
+15:45:00.087 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details.. 
+15:45:04.769 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message.. 
+15:45:04.851 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finishing TC001_AccountRagistrationTest ****
+15:45:25.104 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\eclipse-workspace\Opencartv121\master.xml
+
+15:46:16.874 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Starting TC001_AccountRagistrationTest ****
+15:46:17.140 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Myaccount Link.. 
+15:46:17.887 [main] INFO  testCases.TC001_AccountRegistrationTest - Click on Register Link.. 
+15:46:17.907 [main] INFO  testCases.TC001_AccountRegistrationTest - Providing Customer Details.. 
+15:46:19.169 [main] INFO  testCases.TC001_AccountRegistrationTest - Validating Expected Message.. 
+15:46:19.207 [main] INFO  testCases.TC001_AccountRegistrationTest - ***** Finishing TC001_AccountRagistrationTest ****
+09:22:16.590 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.595 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+09:22:16.598 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.598 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.598 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.598 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.598 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.599 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.604 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 4 ms.
+09:22:16.612 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 7 ms.
+09:22:16.613 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.613 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.614 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.614 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.614 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.614 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.616 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.616 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.616 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.616 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.618 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.619 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.619 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.619 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.620 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+09:22:16.620 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.622 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.622 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.623 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+09:22:16.623 [main] INFO  org.testng.internal.Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+09:22:16.629 [main] INFO  org.testng.internal.Utils - [TestNG] Running:
+  C:\Users\nayak\AppData\Local\Temp\testng-eclipse-1535615346\testng-customsuite.xml
+
